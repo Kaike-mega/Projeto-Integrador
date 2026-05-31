@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+
+<title>Movimentações</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<aside class="sidebar">
+
+<div class="logo">
+<i class="fa-solid fa-boxes-stacked"></i>
+<h2>Stock Master</h2>
+</div>
+
+<ul>
+
+<li>
+<a href="index.html">
+<i class="fa-solid fa-chart-pie"></i>
+Dashboard
+</a>
+</li>
+
+<li>
+<a href="produtos.html">
+<i class="fa-solid fa-box"></i>
+Produtos
+</a>
+</li>
+
+<li class="active">
+<a href="movimentacoes.html">
+<i class="fa-solid fa-arrow-right-arrow-left"></i>
+Movimentações
+</a>
+</li>
+
+</ul>
+
+</aside>
+
+<main class="content">
+
+<h1>Movimentações</h1>
+
+<div class="area-produtos">
+
+<h2>Registrar Movimentação</h2>
+
+<select id="produto">
+
+<option value="">
+Selecione um produto
+</option>
+
+</select>
+
+<select id="tipo">
+
+<option value="ENTRADA">
+Entrada
+</option>
+
+<option value="SAIDA">
+Saída
+</option>
+
+</select>
+
+<input
+type="number"
+id="quantidade"
+placeholder="Quantidade">
+
+<button onclick="registrarMovimentacao()">
+Registrar
+</button>
+
+</div>
+
+<br>
+
+<div class="area-produtos">
+
+<h2>Histórico</h2>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Produto</th>
+<th>Tipo</th>
+<th>Quantidade</th>
+<th>Data</th>
+</tr>
+
+</thead>
+
+<tbody id="historico">
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="movimentacoes.js"></script>
+
+</body>
+</html>
